@@ -1,0 +1,6 @@
+{
+  "name": "Retail Demand Forecasting & Inventory AI",
+  "description": "Machine learning demand forecasting system for retail inventory with real-time POS data integration, multi-model time-series predictions, reorder automation, and market intelligence.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
